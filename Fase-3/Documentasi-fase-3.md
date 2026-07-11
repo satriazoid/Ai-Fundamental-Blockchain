@@ -1,88 +1,57 @@
-# Fase 3 - Deploy ERC-20 Token
+# Fase 3 - Token ERC-20
 
-## Informasi Mahasiswa
+Fase ini memperkenalkan konsep token digital dengan standar ERC-20 dan cara mendeploy smart contract ke jaringan testnet.
 
-- Nama Token: Apex Token
-- Simbol Token: APEX
-- Network: Ethereum Sepolia
-- Standar Token: ERC-20
+## Tujuan Fase
 
----
+Pada fase ini, Anda belajar:
 
-## Smart Contract
+- membuat smart contract token ERC-20
+- mengatur nama, simbol, dan desimal token
+- deploy token ke jaringan Ethereum Sepolia
+- melakukan transfer token antar wallet
+- memahami dokumentasi transaksi dan kontrak
 
-**Contract Address**
+## File yang Tersedia
 
-```text
-0x9ebdC8ACc879a8284Ae5B3CecfbD280ec307aFA3
-```
+- [ApexToken.sol](ApexToken.sol) - smart contract token utama project
+- [EthjktToken.sol](EthjktToken.sol) - contoh token dari pengajar
+- [Documentasi-fase-3.md](Documentasi-fase-3.md) - dokumentasi lengkap fase 3
 
-**Transaction Hash (Deploy)**
+## Konsep Utama
 
-```text
-0xbcc9f2d4c7cfbd3f0d398096d14d886c5f6a3f4a5cf83ea0feb3b0aa552f04e2
-```
+### 1. ERC-20
+ERC-20 adalah standar untuk token digital yang dapat dipindahkan dan digunakan pada blockchain Ethereum.
 
----
+### 2. Smart Contract
+Token dibuat menggunakan Solidity dan dapat dikontrol melalui fungsi seperti transfer, approve, dan balanceOf.
 
-## Bukti Transfer Token
+### 3. Deployment ke Testnet
+Smart contract dapat di-deploy ke jaringan Sepolia untuk pengujian sebelum dipakai di jaringan utama.
 
-Sebagai bukti bahwa token dapat digunakan untuk transaksi, telah dilakukan transfer token ke alamat wallet pengajar.
+### 4. Verifikasi Transaksi
+Setiap deployment dan transfer memiliki alamat kontrak serta transaction hash sebagai bukti.
 
-**Alamat Tujuan**
-
-```text
-0x9ebdC8ACc879a8284Ae5B3CecfbD280ec307aFA3
-```
-
-**Jumlah Token**
-
-```text
-10 APEX
-```
-
-**Transaction Hash (Transfer)**
-
-```text
-0xbcc9f2d4c7cfbd3f0d398096d14d886c5f6a3f4a5cf83ea0feb3b0aa552f04e2
-```
-
----
-
-## Spesifikasi Token
-
-| Properti | Nilai |
-|----------|--------|
-| Token Name | Apex Token |
-| Symbol | APEX |
-| Decimals | 18 |
-| Standard | ERC-20 |
-| Network | Ethereum Sepolia |
-
----
-
-## Langkah yang Dilakukan
-
-- Membuat smart contract ERC-20 menggunakan Solidity.
-- Mengubah nama token menjadi **Apex Token**.
-- Mengubah simbol token menjadi **APEX**.
-- Compile smart contract menggunakan Remix IDE.
-- Deploy smart contract ke jaringan Ethereum Sepolia menggunakan MetaMask.
-- Menyimpan Contract Address dan Transaction Hash.
-- Melakukan transfer token ke wallet pengajar sebagai bukti bahwa token dapat digunakan.
-
----
-
-## Tools
+## Tools yang Digunakan
 
 - Remix IDE
 - MetaMask
-- Ethereum Sepolia Testnet
-- OpenZeppelin ERC-20
-- Etherscan Sepolia
+- Ethereum Sepolia
+- Etherscan
+- OpenZeppelin
 
----
+## Alur Kerja
 
-## Status
+1. Buat smart contract ERC-20
+2. Compile di Remix
+3. Deploy ke Sepolia menggunakan MetaMask
+4. Simpan alamat kontrak dan transaction hash
+5. Lakukan transfer token sebagai bukti fungsional
 
-Fase 3 selesai.
+## Catatan Penting
+
+Pastikan Anda menggunakan jaringan testnet dan tidak membagikan private key atau seed phrase.
+
+## Kesimpulan
+
+Fase 3 menjadi jembatan penting dari pemrograman dasar menuju pengembangan aplikasi DeFi dan kontrak pintar yang dapat berinteraksi langsung dengan blockchain.
